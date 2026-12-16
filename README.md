@@ -10,7 +10,7 @@ This module expects that the name of an existing resource group is provided.
 
 ```hcl
 module "eh_namespace" {
-  source  "snowplow-devops/event-hub-namespace/azurerm"
+  source = "snowplow-devops/event-hub-namespace/azurerm"
 
   name                = var.name
   resource_group_name = var.resource_group_name
